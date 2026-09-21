@@ -7,6 +7,15 @@
 	"items": [
 		
 			{
+				"id": "http://darribas.micro.blog/2026/09/21/new-gladpodcast-episode-just-dropped.html",
+				
+				"content_html": "<p>New #GLaDpodcast <a href=\"https://www.podbean.com/ew/pb-6gdus-1b64827\">episode</a> just dropped: how to give (bad) talks! We do not presume to know how to give good talks but, when it comes to bad ones, we have a stock of experience to share! Come for the tips, stay for the (non-existent) rocked babies, the Taylor Swift hints, and the self-recordings!</p>\n<iframe title=\"How to give (bad) talks\" allowtransparency=\"true\" height=\"150\" width=\"100%\" style=\"border: none; min-width: min(100%, 430px);height:150px;\" scrolling=\"no\" data-name=\"pb-iframe-player\" src=\"https://www.podbean.com/player-v2/?i=6gdus-1b64827-pb&from=pb6admin&share=1&download=1&rtl=0&fonts=Verdana&skin=f6f6f6&font-color=auto&logo_link=episode_page&btn-skin=7\" loading=\"lazy\"></iframe>\n",
+				"content_text": "New #GLaDpodcast [episode](https://www.podbean.com/ew/pb-6gdus-1b64827) just dropped: how to give (bad) talks! We do not presume to know how to give good talks but, when it comes to bad ones, we have a stock of experience to share! Come for the tips, stay for the (non-existent) rocked babies, the Taylor Swift hints, and the self-recordings!\n\n<iframe title=\"How to give (bad) talks\" allowtransparency=\"true\" height=\"150\" width=\"100%\" style=\"border: none; min-width: min(100%, 430px);height:150px;\" scrolling=\"no\" data-name=\"pb-iframe-player\" src=\"https://www.podbean.com/player-v2/?i=6gdus-1b64827-pb&from=pb6admin&share=1&download=1&rtl=0&fonts=Verdana&skin=f6f6f6&font-color=auto&logo_link=episode_page&btn-skin=7\" loading=\"lazy\"></iframe>\n",
+				"date_published": "2026-09-21T12:59:43+01:00",
+				"url": "https://me.darribas.org/2026/09/21/new-gladpodcast-episode-just-dropped.html",
+				"tags": ["Notes","Academic"]
+			},
+			{
 				"id": "http://darribas.micro.blog/2026/09/16/spending-today-and-tomorrow-at.html",
 				
 				"content_html": "<p>Spending today and tomorrow at #UKEO26 in Warwick. Excited to meet all the satellite nerds in the UK, at the same time, in the same building! If you’re around and would like to catch up over coffee, get in touch!</p>\n",
@@ -45,8 +54,8 @@
 			{
 				"id": "http://darribas.micro.blog/2026/07/19/summer-rain-fog-maine.html",
 				
-				"content_html": "<p>Summer rain fog.</p>\n<p>Maine’26</p>\n<img src=\"uploads/2026/86dc45d812.jpg\" width=\"600\" height=\"255\" alt=\"\">\n",
-				"content_text": "Summer rain fog. \n\nMaine’26\n\n<img src=\"uploads/2026/86dc45d812.jpg\" width=\"600\" height=\"255\" alt=\"\">\n",
+				"content_html": "<p>Summer rain fog.</p>\n<p>Maine’26</p>\n<img src=\"https://me.darribas.org/uploads/2026/86dc45d812.jpg\" width=\"600\" height=\"255\" alt=\"\">\n",
+				"content_text": "Summer rain fog. \n\nMaine’26\n\n<img src=\"https://me.darribas.org/uploads/2026/86dc45d812.jpg\" width=\"600\" height=\"255\" alt=\"\">\n",
 				"date_published": "2026-07-19T12:36:16+01:00",
 				"url": "https://me.darribas.org/2026/07/19/summer-rain-fog-maine.html",
 				"tags": ["Photos"]
