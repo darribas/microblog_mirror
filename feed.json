@@ -7,6 +7,15 @@
 	"items": [
 		
 			{
+				"id": "http://darribas.micro.blog/2026/11/10/heres-my-contribution-for-the.html",
+				
+				"content_html": "<p>Here&rsquo;s my contribution for the <a href=\"https://liverpool.ac.uk/geographic-data-science\">Geographic Data Science Lab</a> #30DayMapChallenge. It started very very simple (&ldquo;can I find the most different neighbors in the UK?&quot;), and over the course of a couple of days &ldquo;chatting&rdquo; in between meetings, evolved into this.</p>\n<p>I think the more interesting part is that process, more than the final outcome, and you can explore that on the page it put together:</p>\n<blockquote>\n<p><a href=\"https://darribas.org/map_challenge26-prompt_only/\">darribas.org/map_chall&hellip;</a></p>\n</blockquote>\n<p>That and, of course, the haikus it cracked to describe each of the images. Just because it can :-)</p>\n<p><img src=\"https://me.darribas.org/uploads/2026/day10-promptonly.jpg\" alt=\"Final Submission\"></p>\n<img src=\"uploads/2026/day10-promptonly.jpg\" alt=\"Three maps highlight different urban and natural areas labeled with specific codes and geographical outlines, accompanied by small UK maps for location context.\">\n",
+				"content_text": "Here's my contribution for the [Geographic Data Science Lab](https://liverpool.ac.uk/geographic-data-science) #30DayMapChallenge. It started very very simple (\"can I find the most different neighbors in the UK?\"), and over the course of a couple of days \"chatting\" in between meetings, evolved into this. \n\nI think the more interesting part is that process, more than the final outcome, and you can explore that on the page it put together:\n\n> [darribas.org/map_chall...](https://darribas.org/map_challenge26-prompt_only/)\n\nThat and, of course, the haikus it cracked to describe each of the images. Just because it can :-)\n\n![Final Submission](https://me.darribas.org/uploads/2026/day10-promptonly.jpg)\n\n\n<img src=\"uploads/2026/day10-promptonly.jpg\" alt=\"Three maps highlight different urban and natural areas labeled with specific codes and geographical outlines, accompanied by small UK maps for location context.\">\n",
+				"date_published": "2026-11-10T11:59:08+00:00",
+				"url": "https://me.darribas.org/2026/11/10/heres-my-contribution-for-the.html",
+				"tags": ["Notes","Academic"]
+			},
+			{
 				"id": "http://darribas.micro.blog/2026/11/09/excited-is-a-bit-of.html",
 				
 				"content_html": "<p>&ldquo;Excited&rdquo; is a bit of an understatement for me here&hellip; Come to hear (and discuss!) about the brave new world we&rsquo;re entering in Geography, and why you should not just sit down and expect the revolution handed down to you ready to digest!</p>\n<p><a href=\"https://gis.harvard.edu/event/gis-day-2026?occ_id=0\">gis.harvard.edu/event/gis&hellip;</a></p>\n<img src=\"uploads/2026/e36c7c7800.png\" alt=\"\">\n",
@@ -45,8 +54,8 @@
 			{
 				"id": "http://darribas.micro.blog/2026/08/03/summer-corner-pyrenees-august.html",
 				
-				"content_html": "<p>Summer corner.</p>\n<p>Pyrenees, August’26.</p>\n<img src=\"uploads/2026/30bfcd7ab1.jpg\" width=\"450\" height=\"600\" alt=\"\">\n",
-				"content_text": "Summer corner. \n\nPyrenees, August’26.\n\n\n<img src=\"uploads/2026/30bfcd7ab1.jpg\" width=\"450\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>Summer corner.</p>\n<p>Pyrenees, August’26.</p>\n<img src=\"https://me.darribas.org/uploads/2026/30bfcd7ab1.jpg\" width=\"450\" height=\"600\" alt=\"\">\n",
+				"content_text": "Summer corner. \n\nPyrenees, August’26.\n\n\n<img src=\"https://me.darribas.org/uploads/2026/30bfcd7ab1.jpg\" width=\"450\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-08-03T17:21:04+00:00",
 				"url": "https://me.darribas.org/2026/08/03/summer-corner-pyrenees-august.html",
 				"tags": ["Photos"]
